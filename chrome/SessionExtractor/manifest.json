@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Rebel Token Extractor",
+  "version": "1.0",
+  "description": "One-click extraction of session cookies",
+  "permissions": ["cookies", "activeTab"],
+  "host_permissions": ["https://privat-test.mycompany.com/*", "https://www.mycompany.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}

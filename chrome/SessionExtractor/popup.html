@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 380px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 13px;
+      color: #333;
+      padding: 16px;
+    }
+    h2 {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .status {
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 12px;
+    }
+    .status.success { background: #d4edda; color: #155724; }
+    .status.error   { background: #f8d7da; color: #721c24; }
+    .status.info    { background: #e8f0fe; color: #1a56db; }
+
+    .cookie-item {
+      background: #f8f9fa;
+      border: 1px solid #e2e6ea;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 8px;
+    }
+    .cookie-item.session-cookie {
+      border-color: #FF6C37;
+      background: #fff7f3;
+    }
+    .cookie-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .cookie-name {
+      font-weight: 600;
+      color: #FF6C37;
+      font-size: 12px;
+    }
+    .copy-btn {
+      padding: 4px 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #555;
+      transition: all 0.15s;
+    }
+    .copy-btn:hover {
+      background: #FF6C37;
+      color: #fff;
+      border-color: #FF6C37;
+    }
+    .copy-btn.copied {
+      background: #28a745;
+      color: #fff;
+      border-color: #28a745;
+    }
+    .cookie-value {
+      font-family: "SF Mono", "Fira Code", monospace;
+      font-size: 11px;
+      color: #555;
+      word-break: break-all;
+      max-height: 48px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cookie-meta {
+      font-size: 10px;
+      color: #888;
+      margin-top: 4px;
+    }
+
+  </style>
+</head>
+<body>
+  <h2>&#128273; Rebel Token Extractor</h2>
+
+  <div id="status" class="status info">Loading cookies...</div>
+
+  <div id="results"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
