@@ -1,0 +1,9 @@
+{
+    "alternate_strings": "$alternate['Foo, 01','Foo, 2']",
+    "alternate_names": "$alternate[Bar1,Bar2]",
+    "counter_string": "$index",
+    "counter_int": $index,
+    "guid": "$guid",
+    "alternate_int_as_string": "$alternate[1,2,3]",
+    "alternate_int": $alternate[1,2]
+}
